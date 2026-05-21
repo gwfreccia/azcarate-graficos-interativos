@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Azcárate et al. — Mean load versus CV</title>
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        background: #f7f4ed;
+        color: #172033;
+    }
+    header {
+        padding: 28px 40px 12px 40px;
+    }
+    h1 {
+        margin: 0 0 8px 0;
+        font-size: 28px;
+        font-weight: 750;
+    }
+    p {
+        max-width: 1150px;
+        line-height: 1.5;
+        font-size: 16px;
+    }
+    .note {
+        background: #ffffff;
+        border: 1px solid #ddd6c8;
+        border-radius: 14px;
+        padding: 14px 18px;
+        margin: 12px 40px 22px 40px;
+        max-width: 1150px;
+    }
+    .chart-card {
+        background: #ffffff;
+        border: 1px solid #ddd6c8;
+        border-radius: 16px;
+        margin: 24px 40px;
+        padding: 10px 10px 18px 10px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .tip {
+        margin: 8px 24px 0 24px;
+        font-size: 14px;
+        color: #4a5568;
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Azcárate et al. — Mean load versus CV</h1>
+    <p>The mean summarizes accumulated load; the coefficient of variation summarizes how unstable that load was.</p>
+</header>
+
+<div class="note">
+    <strong>How to explore:</strong> hover over cells or points to inspect values. Use zoom, box selection, and double click to reset the view.
+</div>
+
+<section class="chart-card">
+    <div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="7a8e7674-62c4-4010-822f-077b9328f7c2" class="plotly-graph-div" style="height:760px; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("7a8e7674-62c4-4010-822f-077b9328f7c2")) {                    Plotly.newPlot(                        "7a8e7674-62c4-4010-822f-077b9328f7c2",                        [{"customdata":{"dtype":"i1","bdata":"AwYEBgUGBgUHBgkGCgYLBgwGDQYOBhAGEQYSBhMGFQYWBhcGGAYZBhoG","shape":"21, 2"},"hovertemplate":"Player: J%{customdata[0]}\u003cbr\u003ePeriod: Pre-Com\u003cbr\u003eMean weekly load: %{x:.0f} AU\u003cbr\u003eCV: %{y:.1f}%\u003cbr\u003eWeeks: %{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"opacity":0.85,"size":12},"mode":"markers+text","name":"Pre-Com","text":["J3","J4","J5","J6","J7","J9","J10","J11","J12","J13","J14","J16","J17","J18","J19","J21","J22","J23","J24","J25","J26"],"textposition":"top center","x":{"dtype":"f8","bdata":"AAAAAABTqkB4d3d399yoQAAAAAAAgJ9AmpmZmZmoo0BVVVVVVfyiQKuqqqqqvqZAAAAAAACRqEAAAAAAABihQFVVVVVVVqVAq6qqqqrRo0CrqqqqKn6lQAAAAAAAaaFAAAAAAAAhoEAAAAAAACWiQKuqqqqqsKRAVVVVVVXknkBVVVVVVZulQFVVVVXVmKVAVVVVVVULpUCrqqqqqnCmQAAAAAAAU6hA"},"y":{"dtype":"f8","bdata":"7c0r8GvgRUD6Z4djWGxBQDC2twEhSTtAJu5R6eSAQkCBf2qEq4dOQOESeDppgERAmsEGI2NjP0DOgKJOTAZRQPdQD\u002fOnhENA0HVzvP\u002fYRUD6Fx0UXVxAQJqw2C0pWU5ARHf4F3gERkBxCNmil61UQGU8X53NrUdA3F1qIhWkQUB54LjQAy9BQAjzxFbAY0BAJ7344POrREDCtEEZ8aJAQPBtcQlTwEpA"},"type":"scatter"},{"customdata":{"dtype":"i1","bdata":"AyYEJgUmBiYHJgklCiYLJgwmDSYOJhAmESYSJhMmFSYWJhcmGCYZJhom","shape":"21, 2"},"hovertemplate":"Player: J%{customdata[0]}\u003cbr\u003ePeriod: Comp\u003cbr\u003eMean weekly load: %{x:.0f} AU\u003cbr\u003eCV: %{y:.1f}%\u003cbr\u003eWeeks: %{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"opacity":0.85,"size":12},"mode":"markers+text","name":"Comp","text":["J3","J4","J5","J6","J7","J9","J10","J11","J12","J13","J14","J16","J17","J18","J19","J21","J22","J23","J24","J25","J26"],"textposition":"top center","x":{"dtype":"f8","bdata":"G8prKK\u002fxnkAor6G8hvSdQA3lNZTX+ZhAG8prKK8Cn0AN5TWU1xiTQEU+6wZT9p1AKK+hvIZGnEAN5TWU12icQFFeQ3kNiKFA5TWU11CGlkCH8hrK65uhQK+hvIbyIJ1AG8prKK\u002f5m0B5DeU1lEecQF5DeQ3loqFADeU1lNdsl0C9hvIaytiZQAAAAACAwqBA5TWU11BXn0C9hvIaSmSjQKK8hvIaG6BA"},"y":{"dtype":"f8","bdata":"oh3Wo+PGQEDjpktFMVlCQDvevd0hsUVA2VkWSNWXQEDqdFgTOe0\u002fQAYDJBNJHDtAUbLfidDjQkDSeNCfASo+QFn6IS00ZTxAOBGsqUxVQEA4CFzG0RE+QD1Hl9zl3jhAHnXsZoKJOUCKJUBJtE9AQEesjIlJND5AiwjkabQnQkAx61NmLbA+QIjQsXYYnD1AXfJGEujsRUBnkrjdOcA6QGDyYI1RBzxA"},"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"shapes":[{"line":{"dash":"dash","width":1},"type":"line","x0":2208.25,"x1":2208.25,"xref":"x","y0":0,"y1":1,"yref":"y domain"},{"line":{"dash":"dash","width":1},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":33.960562977705294,"y1":33.960562977705294,"yref":"y"}],"xaxis":{"range":[964.5357894736841,3627.174736842105],"title":{"text":"Mean total weekly internal load (AU)"}},"yaxis":{"range":[14.459191570692841,93.12388347477781],"title":{"text":"Coefficient of variation of total weekly internal load (%)"}},"margin":{"l":80,"r":40,"t":90,"b":70},"title":{"text":"Scatter \u2014 mean total weekly internal load versus individual variability\u003cbr\u003e\u003csup\u003eEach point represents one player in one seasonal period\u003c\u002fsup\u003e"},"height":760,"legend":{"title":{"text":"Period"}},"annotations":[{"showarrow":false,"text":"Low mean\u003cbr\u003eHigh variability","x":1222.2105263157894,"xanchor":"left","y":82.71238013453127,"yanchor":"top"},{"showarrow":false,"text":"High mean\u003cbr\u003eHigh variability","x":3369.5,"xanchor":"right","y":82.71238013453127,"yanchor":"top"},{"showarrow":false,"text":"Low mean\u003cbr\u003eLow variability","x":1222.2105263157894,"xanchor":"left","y":24.87069491093938,"yanchor":"bottom"},{"showarrow":false,"text":"High mean\u003cbr\u003eLow variability","x":3369.5,"xanchor":"right","y":24.87069491093938,"yanchor":"bottom"}]},                        {"displaylogo": false, "responsive": true}                    )                };            </script>        </div>
+    <p class="tip">Interpretation: players higher on the plot had greater variability. Players farther to the right had greater mean total weekly load.</p>
+</section>
+</body>
+</html>

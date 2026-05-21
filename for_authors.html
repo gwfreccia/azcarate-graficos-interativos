@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Complementary visualizations for Azcárate et al. (2025)</title>
+<style>
+    :root {
+        color-scheme: light;
+        --bg: #f7f4ed;
+        --ink: #172033;
+        --muted: #536173;
+        --line: #ddd6c8;
+        --paper: #ffffff;
+        --accent: #143c66;
+        --accent-soft: #e8eff6;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+    }
+    main {
+        width: min(1120px, calc(100% - 36px));
+        margin: 0 auto;
+        padding: 34px 0 48px 0;
+    }
+    header {
+        margin-bottom: 24px;
+    }
+    h1 {
+        margin: 0 0 12px 0;
+        font-size: clamp(30px, 4vw, 46px);
+        line-height: 1.05;
+        letter-spacing: 0;
+    }
+    h2 {
+        margin: 0 0 10px 0;
+        font-size: 24px;
+        letter-spacing: 0;
+    }
+    p {
+        margin: 0 0 14px 0;
+        max-width: 900px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.55;
+    }
+    a {
+        color: var(--accent);
+        font-weight: 650;
+    }
+    .panel {
+        margin-top: 18px;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+    }
+    .figure-link {
+        display: flex;
+        min-height: 174px;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 20px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: inherit;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.045);
+    }
+    .figure-link:focus,
+    .figure-link:hover {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+    .label {
+        display: inline-flex;
+        width: fit-content;
+        padding: 6px 9px;
+        border-radius: 8px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 700;
+    }
+    ul {
+        margin: 8px 0 0 21px;
+        padding: 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.5;
+    }
+    @media (max-width: 760px) {
+        main {
+            width: min(100% - 28px, 1120px);
+            padding-top: 24px;
+        }
+        .grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Complementary interactive visualizations for Azcárate et al. (2025)</h1>
+        <p>These figures were created as a constructive visual extension of the article <em>Variation in weekly internal training load in professional soccer players</em>. They use the publicly available supplementary spreadsheet and are intended to make individual-level weekly load patterns easier to inspect.</p>
+    </header>
+
+    <section class="panel">
+        <h2>Purpose</h2>
+        <p>The published article highlights the relevance of individual variability in weekly internal training load. The visualizations below emphasize that applied point by showing player-specific temporal patterns and differences between average exposure and variability.</p>
+        <p>They are not intended as a correction or replacement for the original analyses. They are offered as a free scholarly contribution and as a possible resource for communication, teaching, or future methodological extensions.</p>
+    </section>
+
+    <section class="grid" aria-label="Interactive figures">
+        <a class="figure-link" href="authors/heatmap_zscore.html">
+            <span class="label">Figure 1</span>
+            <span>
+                <h2>Within-player z-score heatmap</h2>
+                <span>Each week is compared with the player's own seasonal distribution, making within-player departures from usual load visually explicit.</span>
+            </span>
+        </a>
+
+        <a class="figure-link" href="authors/scatter_media_cv.html">
+            <span class="label">Figure 2</span>
+            <span>
+                <h2>Mean weekly load versus CV</h2>
+                <span>Each player-period combination is positioned by average total weekly load and coefficient of variation.</span>
+            </span>
+        </a>
+    </section>
+
+    <section class="panel">
+        <h2>Reproducibility and code</h2>
+        <p>The code and documentation are available in the public GitHub repository:</p>
+        <p><a href="https://github.com/gwfreccia/azcarate-graficos-interativos">https://github.com/gwfreccia/azcarate-graficos-interativos</a></p>
+        <ul>
+            <li>The original supplementary spreadsheet is not redistributed in the repository.</li>
+            <li>The script expects the worksheet <code>Datos Matriz</code> and computes total weekly internal load as <code>TL_Caja + TL_Mus</code>.</li>
+            <li>Static PNG fallback versions are also included for non-interactive contexts.</li>
+        </ul>
+    </section>
+</main>
+</body>
+</html>
