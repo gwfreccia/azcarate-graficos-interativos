@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Azcárate et al. — Scatter média × CV</title>
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        margin: 0;
+        background: #f7f4ed;
+        color: #172033;
+    }
+    header {
+        padding: 28px 40px 12px 40px;
+    }
+    h1 {
+        margin: 0 0 8px 0;
+        font-size: 28px;
+        font-weight: 750;
+    }
+    p {
+        max-width: 1150px;
+        line-height: 1.5;
+        font-size: 16px;
+    }
+    .note {
+        background: #ffffff;
+        border: 1px solid #ddd6c8;
+        border-radius: 8px;
+        padding: 14px 18px;
+        margin: 12px 40px 22px 40px;
+        max-width: 1150px;
+    }
+    .chart-card {
+        background: #ffffff;
+        border: 1px solid #ddd6c8;
+        border-radius: 8px;
+        margin: 24px 40px;
+        padding: 10px 10px 18px 10px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .tip {
+        margin: 8px 24px 0 24px;
+        font-size: 14px;
+        color: #4a5568;
+    }
+    .top-nav {
+        margin: 8px 40px 0 40px;
+        font-size: 14px;
+    }
+    .top-nav a {
+        color: #143c66;
+        font-weight: 650;
+        text-decoration: none;
+    }
+    .fallback-link {
+        margin: 12px 24px 0 24px;
+        font-size: 14px;
+    }
+    .fallback-link a {
+        color: #143c66;
+        font-weight: 650;
+    }
+    @media (max-width: 720px) {
+        header {
+            padding: 22px 18px 8px 18px;
+        }
+        h1 {
+            font-size: 23px;
+        }
+        .note, .chart-card, .top-nav {
+            margin-left: 18px;
+            margin-right: 18px;
+        }
+        .chart-card {
+            padding-left: 4px;
+            padding-right: 4px;
+        }
+    }
+</style>
+</head>
+<body>
+<nav class="top-nav"><a href="index.html">Voltar para os gráficos</a></nav>
+<header>
+    <h1>Azcárate et al. — Scatter média × CV</h1>
+    <p>A média mostra quanto o jogador acumulou; o CV mostra quão instável foi essa carga.</p>
+</header>
+
+<div class="note">
+    <strong>Como explorar:</strong> passe o mouse sobre os pontos para ver os valores. Use zoom, seleção por retângulo e duplo clique para voltar à visualização inicial.
+</div>
+
+<section class="chart-card">
+    <div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.5.0.min.js" integrity="sha256-fHbNLP+GlIXN+efbQec78UkemUz3NJp7UmfGxC1tNxs=" crossorigin="anonymous"></script>                <div id="88731656-679d-4654-afab-4b9b78eab882" class="plotly-graph-div" style="height:760px; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("88731656-679d-4654-afab-4b9b78eab882")) {                    Plotly.newPlot(                        "88731656-679d-4654-afab-4b9b78eab882",                        [{"customdata":{"dtype":"i1","bdata":"AwYEBgUGBgUHBgkGCgYLBgwGDQYOBhAGEQYSBhMGFQYWBhcGGAYZBhoG","shape":"21, 2"},"hovertemplate":"Jogador: J%{customdata[0]}\u003cbr\u003ePer\u00edodo: Pre-Com\u003cbr\u003eM\u00e9dia semanal: %{x:.0f} AU\u003cbr\u003eCV: %{y:.1f}%\u003cbr\u003eSemanas: %{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"opacity":0.85,"size":12},"mode":"markers+text","name":"Pre-Com","text":["J3","J4","J5","J6","J7","J9","J10","J11","J12","J13","J14","J16","J17","J18","J19","J21","J22","J23","J24","J25","J26"],"textposition":"top center","x":{"dtype":"f8","bdata":"AAAAAABTqkB4d3d399yoQAAAAAAAgJ9AmpmZmZmoo0BVVVVVVfyiQKuqqqqqvqZAAAAAAACRqEAAAAAAABihQFVVVVVVVqVAq6qqqqrRo0CrqqqqKn6lQAAAAAAAaaFAAAAAAAAhoEAAAAAAACWiQKuqqqqqsKRAVVVVVVXknkBVVVVVVZulQFVVVVXVmKVAVVVVVVULpUCrqqqqqnCmQAAAAAAAU6hA"},"y":{"dtype":"f8","bdata":"7c0r8GvgRUD6Z4djWGxBQDC2twEhSTtAJu5R6eSAQkCBf2qEq4dOQOESeDppgERAmsEGI2NjP0DOgKJOTAZRQPdQD\u002fOnhENA0HVzvP\u002fYRUD6Fx0UXVxAQJqw2C0pWU5ARHf4F3gERkBxCNmil61UQGU8X53NrUdA3F1qIhWkQUB54LjQAy9BQAjzxFbAY0BAJ7344POrREDCtEEZ8aJAQPBtcQlTwEpA"},"type":"scatter"},{"customdata":{"dtype":"i1","bdata":"AyYEJgUmBiYHJgklCiYLJgwmDSYOJhAmESYSJhMmFSYWJhcmGCYZJhom","shape":"21, 2"},"hovertemplate":"Jogador: J%{customdata[0]}\u003cbr\u003ePer\u00edodo: Comp\u003cbr\u003eM\u00e9dia semanal: %{x:.0f} AU\u003cbr\u003eCV: %{y:.1f}%\u003cbr\u003eSemanas: %{customdata[1]}\u003cextra\u003e\u003c\u002fextra\u003e","marker":{"opacity":0.85,"size":12},"mode":"markers+text","name":"Comp","text":["J3","J4","J5","J6","J7","J9","J10","J11","J12","J13","J14","J16","J17","J18","J19","J21","J22","J23","J24","J25","J26"],"textposition":"top center","x":{"dtype":"f8","bdata":"G8prKK\u002fxnkAor6G8hvSdQA3lNZTX+ZhAG8prKK8Cn0AN5TWU1xiTQEU+6wZT9p1AKK+hvIZGnEAN5TWU12icQFFeQ3kNiKFA5TWU11CGlkCH8hrK65uhQK+hvIbyIJ1AG8prKK\u002f5m0B5DeU1lEecQF5DeQ3loqFADeU1lNdsl0C9hvIaytiZQAAAAACAwqBA5TWU11BXn0C9hvIaSmSjQKK8hvIaG6BA"},"y":{"dtype":"f8","bdata":"oh3Wo+PGQEDjpktFMVlCQDvevd0hsUVA2VkWSNWXQEDqdFgTOe0\u002fQAYDJBNJHDtAUbLfidDjQkDSeNCfASo+QFn6IS00ZTxAOBGsqUxVQEA4CFzG0RE+QD1Hl9zl3jhAHnXsZoKJOUCKJUBJtE9AQEesjIlJND5AiwjkabQnQkAx61NmLbA+QIjQsXYYnD1AXfJGEujsRUBnkrjdOcA6QGDyYI1RBzxA"},"type":"scatter"}],                        {"template":{"data":{"histogram2dcontour":[{"type":"histogram2dcontour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"choropleth":[{"type":"choropleth","colorbar":{"outlinewidth":0,"ticks":""}}],"histogram2d":[{"type":"histogram2d","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"heatmap":[{"type":"heatmap","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"contourcarpet":[{"type":"contourcarpet","colorbar":{"outlinewidth":0,"ticks":""}}],"contour":[{"type":"contour","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"surface":[{"type":"surface","colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]}],"mesh3d":[{"type":"mesh3d","colorbar":{"outlinewidth":0,"ticks":""}}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"parcoords":[{"type":"parcoords","line":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolargl":[{"type":"scatterpolargl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"bar":[{"error_x":{"color":"#2a3f5f"},"error_y":{"color":"#2a3f5f"},"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"scattergeo":[{"type":"scattergeo","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterpolar":[{"type":"scatterpolar","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"scattergl":[{"type":"scattergl","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatter3d":[{"type":"scatter3d","line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermap":[{"type":"scattermap","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattermapbox":[{"type":"scattermapbox","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scatterternary":[{"type":"scatterternary","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"scattercarpet":[{"type":"scattercarpet","marker":{"colorbar":{"outlinewidth":0,"ticks":""}}}],"carpet":[{"aaxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"baxis":{"endlinecolor":"#2a3f5f","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"#2a3f5f"},"type":"carpet"}],"table":[{"cells":{"fill":{"color":"#EBF0F8"},"line":{"color":"white"}},"header":{"fill":{"color":"#C8D4E3"},"line":{"color":"white"}},"type":"table"}],"barpolar":[{"marker":{"line":{"color":"#E5ECF6","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"pie":[{"automargin":true,"type":"pie"}]},"layout":{"autotypenumbers":"strict","colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#2a3f5f"},"hovermode":"closest","hoverlabel":{"align":"left"},"paper_bgcolor":"white","plot_bgcolor":"#E5ECF6","polar":{"bgcolor":"#E5ECF6","angularaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"radialaxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"ternary":{"bgcolor":"#E5ECF6","aaxis":{"gridcolor":"white","linecolor":"white","ticks":""},"baxis":{"gridcolor":"white","linecolor":"white","ticks":""},"caxis":{"gridcolor":"white","linecolor":"white","ticks":""}},"coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]]},"xaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"yaxis":{"gridcolor":"white","linecolor":"white","ticks":"","title":{"standoff":15},"zerolinecolor":"white","automargin":true,"zerolinewidth":2},"scene":{"xaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"yaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2},"zaxis":{"backgroundcolor":"#E5ECF6","gridcolor":"white","linecolor":"white","showbackground":true,"ticks":"","zerolinecolor":"white","gridwidth":2}},"shapedefaults":{"line":{"color":"#2a3f5f"}},"annotationdefaults":{"arrowcolor":"#2a3f5f","arrowhead":0,"arrowwidth":1},"geo":{"bgcolor":"white","landcolor":"#E5ECF6","subunitcolor":"white","showland":true,"showlakes":true,"lakecolor":"white"},"title":{"x":0.05},"mapbox":{"style":"light"}}},"shapes":[{"line":{"dash":"dash","width":1},"type":"line","x0":2208.25,"x1":2208.25,"xref":"x","y0":0,"y1":1,"yref":"y domain"},{"line":{"dash":"dash","width":1},"type":"line","x0":0,"x1":1,"xref":"x domain","y0":33.960562977705294,"y1":33.960562977705294,"yref":"y"}],"xaxis":{"range":[964.5357894736841,3627.174736842105],"title":{"text":"M\u00e9dia da carga interna total semanal (AU)"}},"yaxis":{"range":[14.459191570692841,93.12388347477781],"title":{"text":"Coeficiente de varia\u00e7\u00e3o da carga interna total semanal (%)"}},"margin":{"l":80,"r":40,"t":90,"b":70},"title":{"text":"Scatter \u2014 m\u00e9dia de carga interna total semanal \u00d7 variabilidade individual\u003cbr\u003e\u003csup\u003eCada ponto representa um jogador em um per\u00edodo da temporada\u003c\u002fsup\u003e"},"height":760,"legend":{"title":{"text":"Per\u00edodo"}},"annotations":[{"showarrow":false,"text":"Baixa m\u00e9dia\u003cbr\u003eAlta variabilidade","x":1222.2105263157894,"xanchor":"left","y":82.71238013453127,"yanchor":"top"},{"showarrow":false,"text":"Alta m\u00e9dia\u003cbr\u003eAlta variabilidade","x":3369.5,"xanchor":"right","y":82.71238013453127,"yanchor":"top"},{"showarrow":false,"text":"Baixa m\u00e9dia\u003cbr\u003eBaixa variabilidade","x":1222.2105263157894,"xanchor":"left","y":24.87069491093938,"yanchor":"bottom"},{"showarrow":false,"text":"Alta m\u00e9dia\u003cbr\u003eBaixa variabilidade","x":3369.5,"xanchor":"right","y":24.87069491093938,"yanchor":"bottom"}]},                        {"displaylogo": false, "responsive": true}                    )                };            </script>        </div>
+    <p class="tip">Leitura: atletas no alto do gráfico tiveram maior instabilidade. Atletas à direita tiveram maior carga média.</p>
+    <p class="fallback-link"><a href="fallback/scatter_media_cv.png">Abrir versão estática em PNG</a></p>
+</section>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azcárate et al. — Gráficos interativos</title>
+<style>
+    :root {
+        color-scheme: light;
+        --bg: #f7f4ed;
+        --ink: #172033;
+        --muted: #536173;
+        --line: #ddd6c8;
+        --paper: #ffffff;
+        --accent: #143c66;
+        --accent-soft: #e8eff6;
+    }
+    * {
+        box-sizing: border-box;
+    }
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+    }
+    main {
+        width: min(1120px, calc(100% - 36px));
+        margin: 0 auto;
+        padding: 34px 0 46px 0;
+    }
+    header {
+        margin-bottom: 24px;
+    }
+    h1 {
+        margin: 0 0 10px 0;
+        font-size: clamp(28px, 4vw, 44px);
+        line-height: 1.05;
+        letter-spacing: 0;
+    }
+    p {
+        margin: 0;
+        max-width: 860px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.55;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 26px;
+    }
+    .chart-link {
+        display: flex;
+        min-height: 190px;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        color: inherit;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.045);
+    }
+    .chart-link:focus,
+    .chart-link:hover {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+    .label {
+        display: inline-flex;
+        width: fit-content;
+        padding: 6px 9px;
+        border-radius: 8px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 700;
+    }
+    h2 {
+        margin: 0 0 9px 0;
+        font-size: 24px;
+        line-height: 1.15;
+        letter-spacing: 0;
+    }
+    .description {
+        color: var(--muted);
+        font-size: 15px;
+        line-height: 1.45;
+    }
+    .fallback {
+        margin-top: 18px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        color: var(--muted);
+    }
+    .fallback a {
+        color: var(--accent);
+        font-weight: 650;
+    }
+    @media (max-width: 760px) {
+        main {
+            width: min(100% - 28px, 1120px);
+            padding-top: 24px;
+        }
+        .grid {
+            grid-template-columns: 1fr;
+        }
+        .chart-link {
+            min-height: 168px;
+            padding: 18px;
+        }
+    }
+</style>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Azcárate et al. — gráficos interativos de monitoramento</h1>
+        <p>Explore os gráficos usados na aula sobre variação intra-individual de carga. Passe o mouse sobre os elementos para ver os valores e use as ferramentas do gráfico para aproximar, selecionar e restaurar a visualização.</p>
+    </header>
+
+    <section class="grid" aria-label="Gráficos disponíveis">
+        <a class="chart-link" href="heatmap_zscore.html">
+            <span class="label">Gráfico 1</span>
+            <span>
+                <h2>Heatmap z-score intra-jogador</h2>
+                <span class="description">Mostra em quais semanas cada atleta ficou acima ou abaixo da própria média de carga interna total.</span>
+            </span>
+        </a>
+
+        <a class="chart-link" href="scatter_media_cv.html">
+            <span class="label">Gráfico 2</span>
+            <span>
+                <h2>Scatter média × CV</h2>
+                <span class="description">Compara carga média semanal e variabilidade individual para identificar perfis de resposta ao longo da temporada.</span>
+            </span>
+        </a>
+    </section>
+
+    <p class="fallback">Se o navegador não carregar a versão interativa, use as versões estáticas: <a href="fallback/heatmap_zscore.png">heatmap em PNG</a> e <a href="fallback/scatter_media_cv.png">scatter em PNG</a>.</p>
+</main>
+</body>
+</html>
