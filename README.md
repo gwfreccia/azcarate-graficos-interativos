@@ -7,6 +7,8 @@ Mini-site estático para compartilhar com alunos os gráficos interativos do mat
 - `index.html`: página de entrada para os alunos.
 - `heatmap_zscore.html`: heatmap interativo de z-score intra-jogador.
 - `scatter_media_cv.html`: scatter interativo de média semanal x CV.
+- `hotmart_heatmap.html`: versão otimizada para iframe da Hotmart.
+- `hotmart_scatter.html`: versão otimizada para iframe da Hotmart.
 - `fallback/`: versões PNG caso o navegador do aluno não carregue o gráfico interativo.
 
 ## Como publicar
